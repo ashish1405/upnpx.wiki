@@ -132,4 +132,4 @@ For this demo, the <b>Browse</b> Action returns a somewhat complicated result in
 Check the <a href='http://code.google.com/p/upnpx/source/browse/trunk/projects/#projects%2Fxcode3%2Fupnpxdemo'>upnpxdemo</a> project, and especially the <a href='http://code.google.com/p/upnpx/source/browse/trunk/projects/xcode3/upnpxdemo/FolderView.m'>FolderView.m</a>, for the full implementation.<br>
 <br>
 <br>
-Next <a href='TutorialEventing.md'>Step 4. Eventing</a>
+Next <a href='TutorialEventing'>Step 4. Eventing</a>
