@@ -25,4 +25,4 @@ Since the UPnPDB only returns the device base class [BasicUPnPDevice](http://cod
 
 This step is in fact quite easy, all you have to know it that upnpx give you instances of Devices, including description and capabilities, in the form of [BasicUPnPDevice](http://code.google.com/p/upnpx/source/browse/trunk/src/api/BasicUPnPDevice.h) base classes and that you need to cast them to the actual device class in order to be ready for the next step.
 
-Next [Step 3. Control ](TutorialControl.md)
+Next [Step 3. Control ](TutorialControl)
