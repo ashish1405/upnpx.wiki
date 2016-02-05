@@ -36,29 +36,29 @@ This is a "Navigation Based" application and in order to link libupnpx.a with it
 
 <b>1. Create a navigation based application:</b>
 
-<img src='http://upnpx.googlecode.com/svn/wiki/images/navapp.png' />
+<img src='https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/navapp.png' />
 
 <br><br>
 
 <b>2. Drag libupnpx.a to the frameworks folder of your project (do not choose copy when asked)</b>
 
-<img src='http://upnpx.googlecode.com/svn/wiki/images/draglibupnpx.png' />
+<img src='https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/draglibupnpx.png' />
 
 <br><br>
 
 <b>3. Set the libupnpx header include paths</b>
 
-<img src='http://upnpx.googlecode.com/svn/wiki/images/includepaths.png' />
+<img src='https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/includepaths.png' />
 
 <br><br>
 
 <b>4. Link against stdc++ and set the <a href='http://developer.apple.com/library/mac/#qa/qa1490/_index.html'>-all_load</a> linker flag</b>
 
-<img src='http://upnpx.googlecode.com/svn/wiki/images/linkstdc.png' />
+<img src='https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/linkstdc.png' />
 
 <br><br>
 
 <b>5. Select a compatible scheme with the one used while building the libupnpx.a library</b>
 <ul><li>example: "Simulator 3.2 | Debug</li></ul>
 
-<img src='http://upnpx.googlecode.com/svn/wiki/images/scheme.png' />
+<img src='https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/scheme.png' />
