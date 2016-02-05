@@ -7,7 +7,7 @@ Your code can read the database and get notifications when an update is done.
 
 Check the project [./upnpx/projects/xcode3/upnpxdemo/upnpxdemo.xcodeproj](http://code.google.com/p/upnpx/source/browse/#svn%2Ftrunk%2Fprojects%2Fxcode3%2Fupnpx%2Fupnpx.xcodeproj) to see an example of a functional ssdp implementation:
 
-![http://upnpx.googlecode.com/svn/wiki/images/ssdpscreen.png](http://upnpx.googlecode.com/svn/wiki/images/ssdpscreen.png)
+![https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/ssdpscreen.png](https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/ssdpscreen.png)
 
 Basically, there are 3 steps to complete to implement SSDP:
 
