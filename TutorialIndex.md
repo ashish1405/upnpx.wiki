@@ -13,4 +13,4 @@
 <br><br>
 <b>Advanced</b>
 <br>
-<ul><li><a href='TutorialNewDevice.md'>Add new Devices to the upnpx stack</a>
+<ul><li><a href='TutorialNewDevice'>Add new Devices to the upnpx stack</a>
