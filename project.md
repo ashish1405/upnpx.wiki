@@ -25,4 +25,4 @@ The source tree contains a number of XCode projects and is organized as follow:
 |:---------------|:--------------|:------------------------------------------------------------------------------|
 
 
-![http://upnpx.googlecode.com/svn/wiki/images/project_structure.png](http://upnpx.googlecode.com/svn/wiki/images/project_structure.png)
+![https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/project_structure.png](https://raw.githubusercontent.com/wiki/ashish1405/upnpx/images/project_structure.png)
