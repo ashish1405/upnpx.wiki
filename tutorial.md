@@ -11,4 +11,4 @@ A UPnP session exist of several steps:
 
 upnpx is an implementation of the [UPnP Specifications](http://www.upnp.org/specs/arch/UPnP-arch-DeviceArchitecture-v1.1.pdf) and has API functions for the different steps. This tutorial give simple examples how to use the upnpx API in order to build your own UPnP Control Point.
 
-This tutorial handles the 6 individual steps and starts at **[Step 0. Addressing](TutorialAddressing.md)**.
+This tutorial handles the 6 individual steps and starts at **[Step 0. Addressing](TutorialAddressing)**.
